@@ -28,8 +28,8 @@ services:
     runtime: static
     rootDir: volleyball-front
     buildCommand: npm install && npm run build
-    # staticPublishPath はリポジトリルートからの相対パス
-    staticPublishPath: ./volleyball-front/build
+    # staticPublishPath は rootDir（volleyball-front）からの相対パス
+    staticPublishPath: ./build
     routes:
       - type: rewrite
         source: /*
